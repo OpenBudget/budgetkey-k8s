@@ -48,9 +48,6 @@ dependencies:
 - name: postgres
   version: v0.0.0
   repository: file://charts-external/postgres
-- name: socialmap
-  version: v0.0.0
-  repository: file://charts-external/socialmap
 - name: themes
   version: v0.0.0
   repository: file://charts-external/themes

@@ -36,7 +36,5 @@ postgres:
   image: budgetkey/budgetkey-postgres:3efcf352910056cd965ca9a0212722fa03fb1840
 search-api:
   image: budgetkey/open-budget-search-api:8da828f87980a1aa459bb632a4d7841becdd94d1
-socialmap:
-  mainpageImage: budgetkey/socialmap-app-main-page:b90903b291f6cb0412854dcb5e8279ed48a82be1
 themes:
   themesImage: budgetkey/budgetkey-app-themes:7a047c6226e7a0fe81073624072b38cf1c2d7d01

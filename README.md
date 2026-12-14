@@ -23,9 +23,8 @@ All code assumes you are inside a bash shell with required dependencies and conn
 
 * Duplicate and modify an existing chart under `charts-external` directory
 * Setup the external app's continuous deployment
-  * Copy the relevant steps from an existing app's [.travis.yml](https://github.com/OriHoch/socialmap-app-main-page/blob/master/.travis.yml)
-  * Also, suggested to keep deployment notes in the app's [README.md](https://github.com/OriHoch/socialmap-app-main-page/blob/master/README.md#deployment)
-  * Follow the app's README to setup Docker and GitHub credentials on Travis
+  * Copy the relevant steps from an existing app's CI, e.g. budgetkey-app's [ci.sh](https://github.com/OpenBudget/budgetkey-app/blob/main/ci.sh) and its [GitHub workflow](https://github.com/OpenBudget/budgetkey-app/blob/main/.github/workflows/deploy.yml)
+  * Set up the Docker and GitHub credentials as the workflow's secrets
 
 ### Modifying secrets
 

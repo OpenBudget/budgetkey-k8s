@@ -29,7 +29,6 @@ LOG_LABELS="app=app
             app=pipelines
             app=postgres
             app=search-api
-            app=socialmap-app-main-page
             app=openprocure-app-main-page
             app=themes"
 
