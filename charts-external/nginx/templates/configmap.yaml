@@ -102,10 +102,42 @@ data:
       rewrite ^ https://next.obudget.org/ permanent;
     }
 
+    # The social map is a part of budgetkey-app, at next.obudget.org/socialmap, with the socialmap theme.
+    # Every old socialmap.org.il URL redirects there, keeping its path and query, and adding the theme.
+    # The path comes from $request_uri, still URL-encoded (unlike $uri), so Hebrew and spaces stay escaped.
+    map $request_uri $socialmap_path {
+      "~^(?<sm_path>[^?]*)" $sm_path;
+    }
+    map $args $socialmap_args {
+      ""               "theme=socialmap";
+      "~(^|&)theme="   $args;
+      default          "theme=socialmap&$args";
+    }
+
     server {
       server_name socialmap.org.il www.socialmap.org.il;
+
+      # The site's own two pages
+      location = / {
+        return 301 https://next.obudget.org/socialmap?$socialmap_args;
+      }
+      location ~ ^/hakol-kore/?$ {
+        return 301 https://next.obudget.org/socialmap/hakol-kore?$socialmap_args;
+      }
+      # Its pictures, which moved
+      location ~ ^/assets/img/(bg[123]\.jpg|icon-(?:flag|hadash|coins)\.svg|down-left-arrow\.svg|hasadna-logo-he-ar-en\.png|manhigut-ezrachit\.png|logo-joint\.png|logo-migdal\.svg)$ {
+        return 301 https://next.obudget.org/assets/socialmap/$1;
+      }
+      # The API and other files for machines: as they are, without a theme, keeping the request's method
+      location ~ ^/(api|search|get|lists|auth|datapackages|_fonts|mcp|\.well-known)(/|$) {
+        return 308 https://next.obudget.org$request_uri;
+      }
+      location ~ ^/(robots\.txt|favicon\.ico)$ {
+        return 308 https://next.obudget.org$request_uri;
+      }
+      # Any other page (/i/..., /s/..., /about...) is budgetkey-app's, under the social map's theme
       location / {
-        proxy_pass http://socialmap-app-main-page:8000/;
+        return 301 https://next.obudget.org$socialmap_path?$socialmap_args;
       }
     }
 

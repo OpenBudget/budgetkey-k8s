@@ -127,11 +127,6 @@ search-api-new:
   resources: >
     {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "165m", "memory": "536Mi"}}
 
-socialmap:
-  enabled: true
-  mainpageResources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "78m", "memory": "536Mi"}}
-
 openprocure:
   enabled: true
   mainpageResources: >
