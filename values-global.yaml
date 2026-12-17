@@ -16,36 +16,6 @@ api:
   resources: >
     {"requests": {"cpu": "2500m", "memory": "3Gi"}, "limits": {"cpu": "2500m", "memory": "3Gi"}}
 
-app-generic-item:
-  enabled: false
-  resources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "165m", "memory": "641Mi"}}
-
-app-main-page:
-  enabled: false
-  resources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "78m", "memory": "536Mi"}}
-
-app-source-of-money:
-  enabled: true
-  resources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "78m", "memory": "536Mi"}}
-
-app-profile:
-  enabled: false
-  resources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "78m", "memory": "339Mi"}}
-
-app-about:
-  enabled: false
-  resources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "78m", "memory": "435Mi"}}
-
-app-search:
-  enabled: false
-  resources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "78m", "memory": "641Mi"}}
-
 data-input:
   enabled: true
   resources: >
@@ -126,13 +96,3 @@ search-api-new:
   enabled: false
   resources: >
     {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "165m", "memory": "536Mi"}}
-
-openprocure:
-  enabled: true
-  mainpageResources: >
-    {"requests": {"cpu": "25m", "memory": "256Mi"}, "limits": {"cpu": "78m", "memory": "339Mi"}}
-
-themes:
-  enabled: true
-  resources: >
-    {"requests": {"cpu": "1m", "memory": "10Mi"}, "limits": {"memory": "200Mi"}}

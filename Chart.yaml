@@ -9,9 +9,6 @@ dependencies:
 - name: api
   version: v0.0.0
   repository: file://charts-external/api
-- name: app-source-of-money
-  version: v0.0.0
-  repository: file://charts-external/app-source-of-money
 - name: data-input
   version: v0.0.0
   repository: file://charts-external/data-input
@@ -39,15 +36,9 @@ dependencies:
 - name: nginx
   version: v0.0.0
   repository: file://charts-external/nginx
-- name: openprocure
-  version: v0.0.0
-  repository: file://charts-external/openprocure
 - name: pipelines
   version: v0.0.0
   repository: file://charts-external/pipelines
 - name: postgres
   version: v0.0.0
   repository: file://charts-external/postgres
-- name: themes
-  version: v0.0.0
-  repository: file://charts-external/themes
