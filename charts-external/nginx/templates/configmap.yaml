@@ -223,14 +223,6 @@ data:
        add_header Access-Control-Allow-Origin *;
     }
 
-    location /govbuy/ {
-        proxy_pass http://openprocure-app-main-page:8000;
-    }
-
-    location /income/ {
-        proxy_pass http://budgetkey-app-source-of-money:8000;
-    }
-
     location /mcp {
         proxy_pass http://mcp:8000/mcp;
     }

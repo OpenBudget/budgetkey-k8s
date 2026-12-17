@@ -9,11 +9,6 @@ else
 fi
 
 LOG_LABELS="app=app
-            app=app-generic-item
-            app=app-main-page
-            app=app-profile
-            app=app-about
-            app=app-search
             app=data-input
             app=dgp-server
             app=dgp-ui
@@ -28,9 +23,7 @@ LOG_LABELS="app=app
             app=nginx
             app=pipelines
             app=postgres
-            app=search-api
-            app=openprocure-app-main-page
-            app=themes"
+            app=search-api"
 
 for label in $LOG_LABELS; do
     echo "${label}"
