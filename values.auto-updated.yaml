@@ -1,7 +1,7 @@
 api:
   image: budgetkey/budgetkey-api:526c0e88027718db62c50ce8b39ab68f1e5c5165
 app:
-  image: budgetkey/budgetkey-app:4e7295128077b93f7d2e57faea333dd931e1e287
+  image: budgetkey/budgetkey-app:14fa8339402d1a2ea63a918d7b42b6a9d61c6cc2
 app-about:
   image: budgetkey/budgetkey-app-about:022150a2124f7f46ff267ac07e42521de21fd856
 app-generic-item:
