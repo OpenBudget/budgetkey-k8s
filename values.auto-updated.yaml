@@ -17,7 +17,7 @@ mcp:
 nginx:
   image: budgetkey/open-budget-nginx-frontend:117077065b87884f3ae4c5be018763de64e1f66b
 pipelines:
-  image: budgetkey/budgetkey-data-pipelines:df963ba7dee8a7e115cbb0c856a0c97c8f6e95bf
+  image: budgetkey/budgetkey-data-pipelines:6f6773742b1b41ff85bc334e33893d3b9d86050c
 postgres:
   image: budgetkey/budgetkey-postgres:3efcf352910056cd965ca9a0212722fa03fb1840
 search-api:
